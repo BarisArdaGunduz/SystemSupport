@@ -1,6 +1,6 @@
-# SystemCallSupport
+# System Support
 
-PHP tabanlı çok rollü (Yönetici, Personel, Müşteri) destek ve çağrı kayıt sistemi.
+PHP tabanlı çok rollü (Yönetici, Personel, Müşteri) destek ve çağrı kayıt ve kontrol sistemi.
 
 ## Genel Bakış
 
